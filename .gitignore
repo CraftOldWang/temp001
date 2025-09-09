@@ -2,3 +2,10 @@
 *.in
 *.out
 *.myout
+*.log
+apsp/apsp
+prefix_sum/prefix_sum
+softmax/softmax
+apsp/main
+prefix_sum/main
+softmax/main
